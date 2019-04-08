@@ -3,7 +3,8 @@ Welcome to the coco wiki!
 # Personal password brute list generaion tool
 
 General personal info taken into account:
-* data of birth
+* date of birth
+* year of registration
 * name
 * email
 
