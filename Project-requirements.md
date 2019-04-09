@@ -13,3 +13,7 @@
 * (optical) prepare infrastructure for adding any new resource handler 
 
 ## Interface 
+Input is a config file with name or setup for social network engine. Including sources range.
+GUI = config set up.
+Output - list of passwords ordered by probability. 
+Add feature for exclusion of all possible passwords from the given list. 
